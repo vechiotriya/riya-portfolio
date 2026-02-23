@@ -85,6 +85,9 @@ const Contact = () => {
 
     if (res.ok) {
       toast.success("Message sent 🎉");
+      setVisitorEmail("");
+      setVisitorMessage("");
+      setVisitorName("");
     } else {
       toast.error("Something went wrong");
     }
@@ -242,7 +245,7 @@ const Contact = () => {
               onClick={() => {
                 sendEmail();
               }}
-              disabled={(errorState.name || errorState.email || errorState.message||loading)? true : false}
+              disabled={(errorState.name || errorState.email || errorState.message||loading||!visitorEmail||!visitorMessage||!visitorName)? true : false}
               className="bg-black text-white pixel-font flex justify-center items-center gap-2 group hover:bg-white hover:text-black transition-transform active:scale-95"
             >
               <Send className="w-5 h-5 text-white group-hover:animate-bounce group-hover:text-black" />
