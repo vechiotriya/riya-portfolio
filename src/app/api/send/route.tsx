@@ -1,5 +1,4 @@
 import { Resend } from "resend";
-import * as React from "react";
 import EmailTemplate from "@/components/email-template";
 
 const { RESEND_API_KEY } = process.env;
