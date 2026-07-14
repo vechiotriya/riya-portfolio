@@ -128,9 +128,9 @@ const Contact = () => {
               <div>
                 <h4 className="mb-1 pixel-font text-white text-xs">LOCATION</h4>
                 <p className="text-sm text-white/80">
-                  Panjim, Goa, India
+                  Maharashtra, India
                   <br />
-                  Open to remote and onsite opportunities
+                  Open to remote and all onsite opportunities
                 </p>
               </div>
             </div>
