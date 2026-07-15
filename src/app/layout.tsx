@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     "Portfolio of Riya Vechiot, a React Native mobile developer building modern, high-performance applications. Available for hire.",
   keywords: [
     "Riya Vechiot",
+    "Vechiot Riya",
     "React Native Developer",
     "Mobile App Developer",
     "Portfolio",

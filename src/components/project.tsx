@@ -9,8 +9,10 @@ import {
 } from "lucide-react";
 import { ProjectItemProps } from "@/constants/types";
 import { projects } from "@/constants/data";
+import { useRouter } from "next/navigation";
 
 const ProjectItem: React.FC<ProjectItemProps> = ({
+  id,
   type,
   timeline,
   image,
@@ -20,8 +22,11 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
   demoUrl,
   githubUrl,
 }) => {
+  const router=useRouter();
   return (
-    <div className="relative bg-white pixel-shadow border-4 border-black overflow-hidden hover:border-purple-400 hover:scale-[110%]">
+    <div onClick={()=>{
+      router.push(`/project/${id}`);
+    }} className="relative hover:cursor-pointer bg-white pixel-shadow border-4 border-black overflow-hidden hover:border-purple-400 hover:scale-[110%]">
       <div className="relative h-48 overflow-hidden border-b-4 border-black">
         <Image
           src={image}
@@ -94,11 +99,12 @@ const Project = () => {
       </span>
       <div className="grid md:grid-cols-3 gap-8">
         {projects.length > 0
-          ? projects.map((project, index) => (
+          ? projects.map((project) => (
               <ProjectItem
                 timeline={project.timeline}
                 type={project.type}
-                key={index}
+                id={project.id}
+                key={project.id}
                 image={project.image}
                 name={project.name}
                 description={project.description}

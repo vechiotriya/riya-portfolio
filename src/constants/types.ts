@@ -1,6 +1,7 @@
 import { ReactNode } from "react";
 
 export interface ProjectItemProps {
+  id:string;
   type: "work" | "personal";
   timeline: string;
   image: string;
@@ -9,6 +10,20 @@ export interface ProjectItemProps {
   tags: string[];
   demoUrl?: string;
   githubUrl?: string;
+}
+export interface ProjectData {
+  id:string;
+  type: "work" | "personal";
+  timeline: string;
+  image: string;
+  extraImage?: string[];
+  name: string;
+  description: string;
+  article:string;
+  tags: string[];
+  demoUrl?: string;
+  githubUrl?: string;
+  mobileApp?: boolean;
 }
 
 export type SkillTuple = [string, number, ReactNode];
