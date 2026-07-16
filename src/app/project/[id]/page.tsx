@@ -32,17 +32,14 @@ const ProjectInfo = () => {
   if (!projectData) notFound();
 
   return (
-    <main className=" flex flex-col">
-      <div className="relative">
+    <main className="flex flex-col">
         <Image
           src={projectData?.image || ""}
           alt={projectData?.name || ""}
           width={500}
           height={1300}
-          className="w-full border-b-4 border-black h-100 object-cover object-[50%_50%]"
+          className="w-full border-b-4 border-black h-100 md:h-50 object-cover object-[50%_50%]"
         />
-        <div className="absolute inset-0 bg-black/5" />
-      </div>
       <section className="flex relative flex-col items-center w-full h-full px-6">
         <div className="absolute inset-0 opacity-5">
           <div className="grid grid-cols-20 grid-rows-20 w-full h-full">
@@ -52,11 +49,11 @@ const ProjectInfo = () => {
           </div>
         </div>
         <Sparkles className="w-12 h-12 absolute inset-0 top-8 left-3 animate-bounce text-purple-400 opacity-40" />
-        <Clover className="w-15 h-15 absolute inset-0 top-50 left-45 animate-bounce text-emerald-400 opacity-40" />
-        <TabletSmartphone className="w-15 h-15 absolute top-30 right-20 animate-bounce text-yellow-400 opacity-40" />
+        <Clover className="w-15 h-15 absolute inset-0 top-80 md:top-50 left-45 animate-bounce text-emerald-400 opacity-40" />
+        <TabletSmartphone className="w-15 h-15 absolute top-10 right-20 animate-bounce text-yellow-400 opacity-40" />
         <Disc3 className="w-15 h-15 absolute top-70 right-10 animate-spin text-blue-400 opacity-40"/>
-        <Gamepad2 className="w-15 h-15 absolute top-130 left-70 animate-spin text-red-700 opacity-40"/>
-        <Swords className="w-15 h-15 absolute top-150 right-50 animate-pulse text-green-700 opacity-40"/>
+        <Gamepad2 className="w-15 h-15 absolute top-120 left-90 md:left-70 animate-spin text-red-700 opacity-40"/>
+        <Swords className="w-15 h-15 absolute top-190 md:top-160 right-0 md:right-5 animate-pulse text-green-700 opacity-40"/>
         <h1 className="pixel-font text-3xl block my-7 bg-linear-to-r from-pink-800 via-purple-500 to-blue-800 bg-clip-text text-transparent mt-30">
           {projectData?.name.toUpperCase()}
         </h1>
