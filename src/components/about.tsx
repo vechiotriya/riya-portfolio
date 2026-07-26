@@ -39,7 +39,7 @@ const About = () => {
             <MapPin className="w-5 h-5 mt-1 text-amber-300" />
             <div>
               <h3 className="mb-1 pixel-font text-sm text-black">LOCATION</h3>
-              <p className="text-sm text-gray-600">Panjim, Goa</p>
+              <p className="text-sm text-gray-600">Mumbai, Maharashtra</p>
             </div>
           </div>
           <div className="flex items-start gap-3 mb-4 pb-4 border-b-2 border-black">

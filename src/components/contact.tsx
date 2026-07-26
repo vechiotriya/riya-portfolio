@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import Tag from "./tag";
 import { Button } from "./ui/button";
-import { Github, Linkedin, Mail, MapPin, Send } from "lucide-react";
+import { Github, Info, Linkedin, Mail, Send } from "lucide-react";
 import { isEmpty, validateEmail } from "@/lib/utils";
 import { Textarea } from "./ui/textarea";
 import { toast } from "sonner";
@@ -22,7 +22,7 @@ const SocialLink: React.FC<SocialLinkProps> = ({
 }) => {
   return (
     <Button
-      className={`bg-white flex p-4 gap-2 md:gap-4 text-black border-2 border-black ${label === "Email" ? "hover:cursor-default" : "hover:cursor-pointer hover:scale-[90%]"}`}
+      className={`bg-white flex justify-center p-4 gap-2 md:gap-x-4 text-black border-2 border-black ${label === "Email" ? "hover:cursor-default" : "hover:cursor-pointer hover:scale-[90%]"}`}
       onClick={() => {
         if (label !== "Email") {
           window.open(url, "_blank", "noopener,noreferrer");
@@ -53,13 +53,13 @@ const Contact = () => {
   const [loading, setLoading] = useState<boolean>(false);
   const socials: SocialLinkProps[] = [
     {
-      icon: <Github className="w-6 h-6" />,
+      icon: <Github className="w-7 h-6" />,
       label: "GitHub",
       url: "https://github.com/vechiotriya",
       username: "@vechiotriya",
     },
     {
-      icon: <Linkedin className="w-6 h-6" />,
+      icon: <Linkedin className="w-7 h-6" />,
       label: "LinkedIn",
       url: "https://linkedin.com/in/riya-vechiot",
       username: "riya-vechiot",
@@ -124,13 +124,11 @@ const Contact = () => {
           </div>
           <div className="p-8 bg-black text-white border-4 border-black pixel-shadow">
             <div className="flex items-start gap-3 mb-4">
-              <MapPin className="w-5 h-5 mt-1" />
+              <Info className="w-5 h-5 mt-1" />
               <div>
-                <h4 className="mb-1 pixel-font text-white text-xs">LOCATION</h4>
+                <h4 className="mb-1 pixel-font text-white text-xs">OPEN TO WORK</h4>
                 <p className="text-sm text-white/80">
-                  Maharashtra, India
-                  <br />
-                  Open to remote and all onsite opportunities
+                  2 weeks notice period · Remote-first · Open to relocation
                 </p>
               </div>
             </div>
