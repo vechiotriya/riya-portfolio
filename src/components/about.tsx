@@ -70,7 +70,7 @@ const About = () => {
           </div>
           <div className="space-y-4 text-gray-600 text-sm">
             <p>
-              {`I'm a junior software developer passionate about building efficient and user-friendly applications. With experience in JavaScript, React, React Native, and Java, I have worked across domains like game development, mobile apps, and automation testing through personal projects and/or at workplace, making me highly versatile with a quick turnaround in teams working with tech stacks unknown to me. Always eager to learn and grow, I thrive in dynamic environments where I can collaborate and create impactful solutions.`}
+              {`I'm a software developer passionate about building efficient and user-friendly applications. With experience in JavaScript, React, React Native, and Java, I have worked across domains like game development, mobile apps, and automation testing through personal projects and/or at workplace, making me highly versatile with a quick turnaround in teams working with tech stacks unknown to me. Always eager to learn and grow, I thrive in dynamic environments where I can collaborate and create impactful solutions.`}
             </p>
           </div>
         </div>

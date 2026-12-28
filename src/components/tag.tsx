@@ -14,7 +14,7 @@ const tagClass=cva('flex items-center justify-center border-4 border-black pixel
         size: {
             small: 'text-[12px] py-1.5 px-1 border-3',
             medium: 'text-sm px-6 py-3',
-            default: 'text-xl px-6 py-3',
+            default: 'text-2xl px-6 py-3',
         },
         shadow: {
             true: 'pixel-shadow',

@@ -56,7 +56,7 @@ const SkillItem = ({
 };
 
 const Skill: React.FC = () => {
-    const skillData: SkillArray = {
+  const skillData: SkillArray = {
     language: [
       ["JavaScript", 4, <Code2 key="js" color="#FFFFFF" className="w-4 h-4" />],
       ["TypeScript", 4, <Code2 key="ts" color="#FFFFFF" className="w-4 h-4" />],
@@ -64,30 +64,89 @@ const Skill: React.FC = () => {
       ["SQL", 3, <Database key="db" color="#FFFFFF" className="w-4 h-4" />],
     ],
     frameworks: [
-      ["React.js", 3.5, <Atom key="react" color="#FFFFFF" className="w-4 h-4" />],
-      ["React Native", 5, <Atom key="native" color="#FFFFFF" className="w-4 h-4" />],
-      ["Redux Toolkit", 3, <Atom key="rtk" color="#FFFFFF" className="w-4 h-4" />],
-      ["Selenium", 4, <ShieldCheck key="selenium" color="#FFFFFF" className="w-4 h-4" />],
-      ["Appium", 2, <ShieldCheck key="appium" color="#FFFFFF" className="w-4 h-4" />],
+      [
+        "React.js",
+        3.5,
+        <Atom key="react" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "React Native",
+        5,
+        <Atom key="native" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Redux Toolkit",
+        3,
+        <Atom key="rtk" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Selenium",
+        4,
+        <ShieldCheck key="selenium" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Appium",
+        2,
+        <ShieldCheck key="appium" color="#FFFFFF" className="w-4 h-4" />,
+      ],
       ["Next.js", 2.5, <Atom key="next" color="#FFFFFF" className="w-4 h-4" />],
-      ["Tailwind", 4, <Palette key="tailwind" color="#FFFFFF" className="w-4 h-4" />],
-      ["Mapbox", 3, <MapPinned key="map" color="#FFFFFF" className="w-4 h-4" />],
-      ["ThirdWeb", 3, <GlobeLock key="third" color="#FFFFFF" className="w-4 h-4" />],
-      ["Expo", 4, <Smartphone key="expo" color="#FFFFFF" className="w-4 h-4" />],
+      [
+        "Tailwind",
+        4,
+        <Palette key="tailwind" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Mapbox",
+        3,
+        <MapPinned key="map" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "ThirdWeb",
+        3,
+        <GlobeLock key="third" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "ESLint",
+        2,
+        <Toolbox key="eslint" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Expo",
+        4,
+        <Smartphone key="expo" color="#FFFFFF" className="w-4 h-4" />,
+      ],
     ],
     tools: [
       ["Git", 0, <Cat key="git" color="#FFFFFF" className="w-4 h-4" />],
-      ["Firebase", 0, <Flame key="firebase" color="#FFFFFF" className="w-4 h-4" />],
-      ["ESLint", 0, <Toolbox key="eslint" color="#FFFFFF" className="w-4 h-4" />],
-      ["Android Studio", 0, <Toolbox key="android" color="#FFFFFF" className="w-4 h-4" />],
-      ["VSCode", 0, <Toolbox key="vscode" color="#FFFFFF" className="w-4 h-4" />],
+      [
+        "Firebase",
+        0,
+        <Flame key="firebase" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "Android Studio",
+        0,
+        <Toolbox key="android" color="#FFFFFF" className="w-4 h-4" />,
+      ],
+      [
+        "VSCode",
+        0,
+        <Toolbox key="vscode" color="#FFFFFF" className="w-4 h-4" />,
+      ],
     ],
     practices: [
       ["Agile", 0, <Sparkle key="agile" color="#FFFFFF" className="w-4 h-4" />],
-      ["Test Automation", 0, <Sparkle key="test" color="#FFFFFF" className="w-4 h-4" />],
+      [
+        "Test Automation",
+        0,
+        <Sparkle key="test" color="#FFFFFF" className="w-4 h-4" />,
+      ],
       ["TDD", 0, <Sparkle key="tdd" color="#FFFFFF" className="w-4 h-4" />],
-      ["BDD", 0, <Sparkle key="bdd" color="#FFFFFF" className="w-4 h-4" />],
-      ["Code Refactoring", 0, <Sparkle key="refactor" color="#FFFFFF" className="w-4 h-4" />],
+      [
+        "Code Refactoring",
+        0,
+        <Sparkle key="refactor" color="#FFFFFF" className="w-4 h-4" />,
+      ],
     ],
   };
   const [active, setActive] = useState(skillData["language"]);

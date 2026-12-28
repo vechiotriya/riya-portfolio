@@ -101,11 +101,11 @@ const Hero = ({ scrollY }: HeroProps) => {
 
         <Tag
           text="Riya Vechiot"
-          className="my-6 bg-linear-to-r from-pink-300 to-purple-200 text-white"
+          className="my-6 bg-linear-to-r from-pink-400 to-purple-200 text-white font-stretch-105% font-bold"
         />
         <h1 className="text-5xl md:text-6xl lg:text-7xl mb-6 tracking-tight">
           <span className="pixel-font text-3xl md:text-4xl block mb-4 bg-linear-to-r from-pink-500 via-purple-500 to-blue-500 bg-clip-text text-transparent">
-            MOBILE APP
+            REACT NATIVE
           </span>
           <span className="pixel-font text-3xl md:text-4xl block relative text-black">
             DEVELOPER
@@ -114,7 +114,7 @@ const Hero = ({ scrollY }: HeroProps) => {
         </h1>
 
         <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
-          Building magical mobile experiences that users love ✨
+          Building cross-platform applications with thoughtful architecture, seamless user experiences, and a little creative magic ✨
         </p>
 
         <div className="flex items-center justify-center gap-4 flex-wrap">

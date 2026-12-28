@@ -33,14 +33,7 @@ const ProjectInfo = () => {
 
   return (
     <main className="flex flex-col">
-        <Image
-          src={projectData?.image || ""}
-          alt={projectData?.name || ""}
-          width={500}
-          height={1300}
-          className="w-full border-b-4 border-black h-100 md:h-50 object-cover object-[50%_50%]"
-        />
-      <section className="flex relative flex-col items-center w-full h-full px-6">
+      <section className="flex relative flex-col items-center w-full h-full px-3">
         <div className="absolute inset-0 opacity-5">
           <div className="grid grid-cols-20 grid-rows-20 w-full h-full">
             {Array.from({ length: 400 }).map((_, i) => (
@@ -54,10 +47,10 @@ const ProjectInfo = () => {
         <Disc3 className="w-15 h-15 absolute top-70 right-10 animate-spin text-blue-400 opacity-40"/>
         <Gamepad2 className="w-15 h-15 absolute top-120 left-90 md:left-70 animate-spin text-red-700 opacity-40"/>
         <Swords className="w-15 h-15 absolute top-190 md:top-160 right-0 md:right-5 animate-pulse text-green-700 opacity-40"/>
-        <h1 className="pixel-font text-3xl block my-7 bg-linear-to-r from-pink-800 via-purple-500 to-blue-800 bg-clip-text text-transparent mt-30">
+        <h1 className="pixel-font text-3xl block my-1 bg-linear-to-r from-pink-800 via-purple-500 to-blue-800 bg-clip-text text-transparent mt-30">
           {projectData?.name.toUpperCase()}
         </h1>
-        <div className="flex flex-col md:flex-row items-center gap-3 my-20 px-2 md:px-0">
+        <div className="flex flex-col md:flex-row items-center gap-3 my-10 px-2 md:px-0">
           <div className="bg-baby-blue max-h-30 p-6 pr-50 flex flex-col gap-4 pixel-shadow">
             <Castle className="w-8 h-8" />
             <p className="text-sm text-gray-600">THE QUEST</p>
