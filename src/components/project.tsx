@@ -119,7 +119,7 @@ const Project = () => {
           : null}
       </div>
       <div className="mb-8 flex flex-row gap-4 w-full items-center mt-8">
-      <div className="pixel-shadow flex items-center justify-center bg-emerald-300 p-2 border-4"><FolderKanban /></div>
+      <div className="pixel-shadow flex items-center justify-center bg-indigo-300 p-2 border-4"><FolderKanban /></div>
       <span className="pixel-font flex items-center justify-center">
         Side Projects
       </span>
