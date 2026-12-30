@@ -8,7 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { projects } from "@/constants/data";
+import { archivedProjects, experience, projects } from "@/constants/data";
 import { cn } from "@/lib/utils";
 import {
   Castle,
@@ -28,7 +28,7 @@ import { notFound, useParams } from "next/navigation";
 
 const ProjectInfo = () => {
   const { id } = useParams();
-  const projectData = projects.find((project) => project.id === id);
+  const projectData = projects.find((project) => project.id === id)|| archivedProjects.find((project) => project.id === id)||experience.find((project) => project.id === id);
   if (!projectData) notFound();
 
   return (
