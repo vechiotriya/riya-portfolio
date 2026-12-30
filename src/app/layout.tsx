@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Press_Start_2P } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import CustomCursor from "@/components/custom-cursor";
 const pressStart2P = Press_Start_2P({
   variable: "--font-press-start-2p",
   weight: "400",
@@ -55,6 +56,7 @@ export default function RootLayout({
         }}
       />
       <body className={`${pressStart2P.variable} antialiased`}>
+        <CustomCursor />
         {children}
         <Analytics />
       </body>

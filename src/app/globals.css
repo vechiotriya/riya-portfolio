@@ -7,41 +7,68 @@ nextjs-portal {
   display: none;
 }
 
-
+/* Hide native cursor only on devices with a mouse */
+@media (hover: hover) and (pointer: fine) {
+  *,
+  *::before,
+  *::after {
+    cursor: none !important;
+  }
+}
 @layer components {
+
   /* Pixel Art Utilities */
-.pixel-font {
-  font-family: "Press Start 2P", monospace;
-  line-height: 1.6;
-  image-rendering: pixelated;
-  color: rgba(0,0,0);
-}
+  .pixel-font {
+    font-family: "Press Start 2P", monospace;
+    line-height: 1.6;
+    image-rendering: pixelated;
+    color: rgba(0, 0, 0);
+  }
 
-.pixel-border {
-  border-width: 4px;
-  border-style: ridge;
-  border-image: repeating-linear-gradient(
-      90deg,
-      black 0px,
-      black 4px,
-      transparent 4px,
-      transparent 8px
-    )
-    4;
-  box-shadow:
-    4px 0 0 0 currentColor,
-    -4px 0 0 0 currentColor,
-    0 4px 0 0 currentColor,
-    0 -4px 0 0 currentColor;
-  image-rendering: pixelated;
-}
+  .pixel-border {
+    border-width: 4px;
+    border-style: ridge;
+    border-image: repeating-linear-gradient(90deg,
+        black 0px,
+        black 4px,
+        transparent 4px,
+        transparent 8px) 4;
+    box-shadow:
+      4px 0 0 0 currentColor,
+      -4px 0 0 0 currentColor,
+      0 4px 0 0 currentColor,
+      0 -4px 0 0 currentColor;
+    image-rendering: pixelated;
+  }
 
-.pixel-shadow {
-  box-shadow:
-    4px 4px 0px rgba(0, 0, 0, 0.5),
-    8px 8px 0px rgba(0, 0, 0, 0.1);
-}
+  .pixel-shadow {
+    box-shadow:
+      4px 4px 0px rgba(0, 0, 0, 0.5),
+      8px 8px 0px rgba(0, 0, 0, 0.1);
+  }
 
+  .custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 60px;
+    pointer-events: none;
+    z-index: 99999;
+
+    background-image: url("/images/custom-cursor.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    transform: translate(-50%, -50%);
+    transition: width 0.25s ease, height 0.25s ease;
+  }
+
+  .custom-cursor.hovering {
+    width: 80px;
+    height: 80px;
+  }
 
 }
 
@@ -53,23 +80,25 @@ nextjs-portal {
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
-  --color-baby-blue:var(--baby-blue);
-  --border: rgba(0,0.5,0.3);
+  --color-baby-blue: var(--baby-blue);
+  --border: rgba(0, 0.5, 0.3);
   --color-border: var(--border);
   --color-background: #FCF9F8;
   --color-foreground: #000;
 }
 
-:root{
-  --radius:5px;
-  --baby-blue:#B1ECFF;
+:root {
+  --radius: 5px;
+  --baby-blue: #B1ECFF;
 }
 
 @layer base {
   * {
     box-sizing: border-box;
     font-family: monospace;
+    cursor: none;
   }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
