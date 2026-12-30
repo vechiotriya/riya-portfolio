@@ -3,12 +3,15 @@ import Image from "next/image";
 import Tag from "./tag";
 import { Button } from "./ui/button";
 import {
+  Archive,
+  BriefcaseBusiness,
   CalendarRangeIcon,
   ExternalLink,
+  FolderKanban,
   Github,
 } from "lucide-react";
 import { ProjectItemProps } from "@/constants/types";
-import { projects } from "@/constants/data";
+import { archivedProjects, experience, projects } from "@/constants/data";
 import { useRouter } from "next/navigation";
 
 const ProjectItem: React.FC<ProjectItemProps> = ({
@@ -26,21 +29,15 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
   return (
     <div onClick={()=>{
       router.push(`/project/${id}`);
-    }} className="relative hover:cursor-pointer bg-white pixel-shadow border-4 border-black overflow-hidden hover:border-purple-400 hover:scale-[110%]">
+    }} className="relative hover:cursor-pointer bg-white pixel-shadow border-4 border-black overflow-hidden hover:border-purple-400 group hover:translate-y-2">
       <div className="relative h-48 overflow-hidden border-b-4 border-black">
         <Image
           src={image}
           alt={name}
           fill
           sizes="100%"
-          className="object-cover relative bg-position-[50%_25%]"
+          className="object-cover relative bg-position-[50%_25%] group-hover:scale-120"
           style={{ imageRendering: "pixelated" }}
-        />
-        <Tag
-          size="small"
-          text={type == "work" ? "WORK" : "PROJECT"}
-          shadow={false}
-          className={`absolute top-2 right-3 bg-linear-to-r ${type == "work" ? "from-orange-300 to-blue-500" : "from-indigo-400 to-pink-300"} text-white text-[10px] border-gray-600 border-dotted`}
         />
       </div>
       <div className="flex flex-col p-4 gap-3">
@@ -97,9 +94,63 @@ const Project = () => {
       <span className="text-gray-600 mb-8">
         Professional adventures and side quests
       </span>
+      <div className="mb-8 flex flex-row gap-4 w-full items-center">
+      <div className="pixel-shadow flex items-center justify-center bg-pink-300 p-2 border-4"><BriefcaseBusiness /></div>
+      <span className="pixel-font flex items-center justify-center">
+        Work Experience
+      </span>
+      </div>
+      <div className="grid md:grid-cols-3 gap-8">
+        {experience.length > 0
+          ? experience.map((exp) => (
+              <ProjectItem
+                timeline={exp.timeline}
+                type={exp.type}
+                id={exp.id}
+                key={exp.id}
+                image={exp.image}
+                name={exp.name}
+                description={exp.description}
+                tags={exp.tags}
+                demoUrl={exp.demoUrl}
+                githubUrl={exp.githubUrl}
+              />
+            ))
+          : null}
+      </div>
+      <div className="mb-8 flex flex-row gap-4 w-full items-center mt-8">
+      <div className="pixel-shadow flex items-center justify-center bg-emerald-300 p-2 border-4"><FolderKanban /></div>
+      <span className="pixel-font flex items-center justify-center">
+        Side Projects
+      </span>
+      </div>
       <div className="grid md:grid-cols-3 gap-8">
         {projects.length > 0
           ? projects.map((project) => (
+              <ProjectItem
+                timeline={project.timeline}
+                type={project.type}
+                id={project.id}
+                key={project.id}
+                image={project.image}
+                name={project.name}
+                description={project.description}
+                tags={project.tags}
+                demoUrl={project.demoUrl}
+                githubUrl={project.githubUrl}
+              />
+            ))
+          : null}
+      </div>
+      <div className="mb-8 flex flex-row gap-4 w-full items-center mt-8">
+      <div className="pixel-shadow flex items-center justify-center bg-lime-300 p-2 border-4"><Archive /></div>
+      <span className="pixel-font flex items-center justify-center">
+        Archived Projects
+      </span>
+      </div>
+      <div className="grid md:grid-cols-3 gap-8">
+        {archivedProjects.length > 0
+          ? archivedProjects.map((project) => (
               <ProjectItem
                 timeline={project.timeline}
                 type={project.type}

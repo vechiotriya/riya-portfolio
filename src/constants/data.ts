@@ -6,90 +6,6 @@ import { ProjectData, StatProps } from "./types";
  */
 export const projects: ProjectData[] = [
   {
-    id:'T3BlcmF0aW9ucw',
-    type: "work",
-    timeline: "May 2021 - May 2022",
-    image:
-      "https://vectorseek.com/wp-content/uploads/2023/04/Infosys-Logo-Vector.jpg",
-    name: "Operations Executive @ Infosys",
-    description:
-      "Gained hands-on SDLC and Agile experience with end-to-end testing and Selenium automation, including automated reporting to improve QA efficiency.",
-    article:'During my time here, I gained hands-on experience with the Software Development Life Cycle (SDLC), automation testing, and Agile methodologies. I was responsible for testing both frontend and backend using tools like Postman and browser developer tools, creating detailed test cases, and logging bugs in Jira. Additionally, I developed Selenium-based automation test scripts for our web product, generating daily test reports that were automatically shared with product owners and the development team via a bash script. This role strengthened my ability to ensure software quality, streamline testing processes, and collaborate effectively within an Agile environment.',
-    tags: [
-      "Java",
-      "Selenium",
-      "Gherkin",
-      "Agile Methodologies",
-      "Jira",
-      "JUnit",
-      "Git",
-      "Test Automation",
-    ],
-    demoUrl: "",
-    githubUrl: "",
-  },
-  {
-    id:'RW5naW5lZXI',
-    type: "work",
-    timeline: "Feb 2024 - Aug 2025",
-    image:
-      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    extraImage:['https://images.prismic.io/riya-vechiot-portfolio/Z9asCTiBA97GihZ3_2.png','https://images.prismic.io/riya-vechiot-portfolio/Z9asDDiBA97GihZ4_3.png','https://images.prismic.io/riya-vechiot-portfolio/Z9asBjiBA97GihZ2_1.png'],
-      name: "Software Engineer 1 @ Homeville Group",
-    description:
-      "I collaborated with product and design teams to deliver scalable solutions, reduced APK size by 50%, improved UX through automation, and implemented custom Firebase analytics to drive performance, quality, and efficient cross-team delivery.",
-    article:'As a Mobile App Developer, I was responsible for understanding requirements from the product and design teams, identifying potential challenges, and collaborating to develop effective solutions. Optimized app performance by reducing APK size by 50% and enhancing user experience by making it more automated. Developed custom Firebase analytics, enabling the product team to gain insights into user activity via the Firebase Analytics dashboard. Leveraging my automation testing experience, I guided the QA team in implementing automated testing through an automation demo and Appium training. Additionally, I proactively improved performance, minimized bugs, and maintained seamless communication for a more efficient development process.',
-      tags: [
-      "React Native",
-      "TypeScript",
-      "Javascript",
-      "Firebase",
-      "Appium",
-      "Git",
-      "Mobile Development",
-      "RTK",
-    ],
-    mobileApp: true,
-    demoUrl: "",
-    githubUrl: "",
-  },
-  {
-    id:'SnVuaW9yVU5N',
-    type: "work",
-    timeline: "Sep 2025 - Present",
-    image:
-      "https://img-cdn.inc.com/image/upload/f_webp,c_fit,w_350,q_auto/inc5000company/The_Unmarketing_Agency_155608.jpg",
-    extraImage:['https://images.prismic.io/riya-vechiot-portfolio/4x8ajdEhZ4MCzAzl_Home.png','https://images.prismic.io/riya-vechiot-portfolio/HxDNwy5JRpFKCKtt_Result-AiSearch-.png','https://images.prismic.io/riya-vechiot-portfolio/0h5mL2Qr8Cad3OSs_AiSearch-KeyBoard-.png'],
-    name: "Junior React Native Developer @ UNM",
-    article:`My Journey Building a Real Estate App for the UAE Market
-
-When I joined this emerging UAE-based real estate company, I knew I'd be building more than just another mobile app. Using Expo as my foundation, I moved fast, shipping features as our direction evolved in those early days.
-
-I built Web3 authentication so users could log in securely via crypto wallets, keeping the experience approachable even for people new to Web3. Since our audience was largely Arabic-speaking, I made right-to-left support a core part of the app, rethinking every screen through an RTL lens rather than just mirroring the layout. Knowing brokers wouldn't always have reliable internet on-site, I paired Redux with offline persistence so the app stayed usable through connectivity drops, syncing back up once the connection returned.
-
-To help buyers feel a property before visiting, I built interactive 3D maps with Mapbox, letting users explore listings spatially instead of just scrolling photos. Trust mattered just as much, so I integrated secure KYC workflows using Sumsub to verify brokers and customers with minimal friction.
-
-As the product grew, I independently designed and built a shared UI component library using Tamagui, cutting down duplicated work between mobile and web. I also worked closely with our web team, picking up Tailwind CSS to help keep our UI/UX consistent everywhere.
-
-Looking back, this project pushed me across security, internationalization, offline architecture, spatial UI, and cross-platform design.`,
-    description:
-      "Built a cross-platform Expo app for a UAE real estate company with Web3 auth, Arabic RTL support, offline-ready Redux, 3D Mapbox property maps, secure Sumsub KYC, a shared Tamagui UI library, and consistent mobile web UI via Tailwind.",
-    tags: [
-      "React Native",
-      "React",
-      "Expo",
-      "TypeScript",
-      "CSS",
-      "Javascript",
-      "Tamagui",
-      "Tailwind",
-      "Github",
-    ],
-    demoUrl: "",
-    mobileApp: true,
-    githubUrl: "",
-  },
-  {
     id:'Q2hvcHBh',
     type: "personal",
     timeline: "Dec 2023",
@@ -125,8 +41,11 @@ Owning both the frontend and backend let me design each screen knowing exactly h
     demoUrl: "",
     githubUrl: "https://github.com/vechiotriya/buoy-app",
     mobileApp: true,
-  },
-  {
+  }
+];
+
+export const archivedProjects: ProjectData[] = [
+    {
     id:'U2hvcHBpbmc',
     type: "personal",
     timeline: "Mar 2019",
@@ -269,8 +188,94 @@ This module provides detailed information about the application's functionality.
     tags: ["Archived", "YOLO algorithm", "Python", "OpenCV", "Kivy"],
     demoUrl: "",
     githubUrl: "https://github.com/vechiotriya/Glance",
-  },
+  }
 ];
+
+export const experience: ProjectData[]=[ {
+    id:'T3BlcmF0aW9ucw',
+    type: "work",
+    timeline: "May 2021 - May 2022",
+    image:
+      "https://vectorseek.com/wp-content/uploads/2023/04/Infosys-Logo-Vector.jpg",
+    name: "Operations Executive @ Infosys",
+    description:
+      "Gained hands-on SDLC and Agile experience with end-to-end testing and Selenium automation, including automated reporting to improve QA efficiency.",
+    article:'During my time here, I gained hands-on experience with the Software Development Life Cycle (SDLC), automation testing, and Agile methodologies. I was responsible for testing both frontend and backend using tools like Postman and browser developer tools, creating detailed test cases, and logging bugs in Jira. Additionally, I developed Selenium-based automation test scripts for our web product, generating daily test reports that were automatically shared with product owners and the development team via a bash script. This role strengthened my ability to ensure software quality, streamline testing processes, and collaborate effectively within an Agile environment.',
+    tags: [
+      "Java",
+      "Selenium",
+      "Gherkin",
+      "Agile Methodologies",
+      "Jira",
+      "JUnit",
+      "Git",
+      "Test Automation",
+    ],
+    demoUrl: "",
+    githubUrl: "",
+  },
+  {
+    id:'RW5naW5lZXI',
+    type: "work",
+    timeline: "Feb 2024 - Aug 2025",
+    image:
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    extraImage:['https://images.prismic.io/riya-vechiot-portfolio/Z9asCTiBA97GihZ3_2.png','https://images.prismic.io/riya-vechiot-portfolio/Z9asDDiBA97GihZ4_3.png','https://images.prismic.io/riya-vechiot-portfolio/Z9asBjiBA97GihZ2_1.png'],
+      name: "Software Engineer 1 @ Homeville Group",
+    description:
+      "I collaborated with product and design teams to deliver scalable solutions, reduced APK size by 50%, improved UX through automation, and implemented custom Firebase analytics to drive performance, quality, and efficient cross-team delivery.",
+    article:'As a Mobile App Developer, I was responsible for understanding requirements from the product and design teams, identifying potential challenges, and collaborating to develop effective solutions. Optimized app performance by reducing APK size by 50% and enhancing user experience by making it more automated. Developed custom Firebase analytics, enabling the product team to gain insights into user activity via the Firebase Analytics dashboard. Leveraging my automation testing experience, I guided the QA team in implementing automated testing through an automation demo and Appium training. Additionally, I proactively improved performance, minimized bugs, and maintained seamless communication for a more efficient development process.',
+      tags: [
+      "React Native",
+      "TypeScript",
+      "Javascript",
+      "Firebase",
+      "Appium",
+      "Git",
+      "Mobile Development",
+      "RTK",
+    ],
+    mobileApp: true,
+    demoUrl: "",
+    githubUrl: "",
+  },
+  {
+    id:'SnVuaW9yVU5N',
+    type: "work",
+    timeline: "Sep 2025 - Present",
+    image:
+      "https://img-cdn.inc.com/image/upload/f_webp,c_fit,w_350,q_auto/inc5000company/The_Unmarketing_Agency_155608.jpg",
+    extraImage:['https://images.prismic.io/riya-vechiot-portfolio/4x8ajdEhZ4MCzAzl_Home.png','https://images.prismic.io/riya-vechiot-portfolio/HxDNwy5JRpFKCKtt_Result-AiSearch-.png','https://images.prismic.io/riya-vechiot-portfolio/0h5mL2Qr8Cad3OSs_AiSearch-KeyBoard-.png'],
+    name: "Junior React Native Developer @ UNM",
+    article:`My Journey Building a Real Estate App for the UAE Market
+
+When I joined this emerging UAE-based real estate company, I knew I'd be building more than just another mobile app. Using Expo as my foundation, I moved fast, shipping features as our direction evolved in those early days.
+
+I built Web3 authentication so users could log in securely via crypto wallets, keeping the experience approachable even for people new to Web3. Since our audience was largely Arabic-speaking, I made right-to-left support a core part of the app, rethinking every screen through an RTL lens rather than just mirroring the layout. Knowing brokers wouldn't always have reliable internet on-site, I paired Redux with offline persistence so the app stayed usable through connectivity drops, syncing back up once the connection returned.
+
+To help buyers feel a property before visiting, I built interactive 3D maps with Mapbox, letting users explore listings spatially instead of just scrolling photos. Trust mattered just as much, so I integrated secure KYC workflows using Sumsub to verify brokers and customers with minimal friction.
+
+As the product grew, I independently designed and built a shared UI component library using Tamagui, cutting down duplicated work between mobile and web. I also worked closely with our web team, picking up Tailwind CSS to help keep our UI/UX consistent everywhere.
+
+Looking back, this project pushed me across security, internationalization, offline architecture, spatial UI, and cross-platform design.`,
+    description:
+      "Built a cross-platform Expo app for a UAE real estate company with Web3 auth, Arabic RTL support, offline-ready Redux, 3D Mapbox property maps, secure Sumsub KYC, a shared Tamagui UI library, and consistent mobile web UI via Tailwind.",
+    tags: [
+      "React Native",
+      "React",
+      "Expo",
+      "TypeScript",
+      "CSS",
+      "Javascript",
+      "Tamagui",
+      "Tailwind",
+      "Github",
+    ],
+    demoUrl: "",
+    mobileApp: true,
+    githubUrl: "",
+  },]
+
 
 export const stats: StatProps[] = [
   { title: "Years of Experience", value: "3+" },
